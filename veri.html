@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangi veriyi neden kullandık · Kayıp Mimar</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0a1122; color: #e6ecf8; font: 15px/1.45 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 36px; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  h2 { margin: 24px 0 8px; font-size: 18px; }
+  p { margin: 6px 0; max-width: 80ch; }
+  a { color: #8fb8ff; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; min-width: 720px; border-collapse: collapse; }
+  th, td { padding: 7px 10px 7px 0; text-align: left; vertical-align: top; border-bottom: 1px solid #26345a; }
+  th { color: #a9b8d8; font-weight: 600; }
+  tr.g td { padding-top: 14px; font-weight: 700; color: #a9b8d8; }
+  .note { color: #a9b8d8; font-size: 13px; }
+  @media print {
+    @page { size: A4 landscape; margin: 9mm; }
+    body { background: #fff; color: #000; font-size: 8.6px; line-height: 1.28; }
+    main { max-width: none; padding: 0; }
+    h1 { font-size: 16px; } h2 { font-size: 11px; margin: 7px 0 2px; }
+    p { max-width: none; margin: 2px 0; }
+    a { color: #000; } table { min-width: 0; }
+    th, td { padding: 2px 6px 2px 0; border-color: #bbb; } th, tr.g td, .note { color: #333; }
+    tr.g td { padding-top: 4px; } .note { font-size: 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hangi veriyi neden kullandık</h1>
+  <p>Kayıp Mimar · Ay üssü simülasyonu · Takım 5</p>
+  <p>Oyundaki her sayı iki türden biridir: kaynağı olan gerçek veri ya da takımın belirlediği oyun değeri. Veriler NASA ve TÜBİTAK UZAY kaynaklarından alınıp oyuna kaydedildi; canlı veri yoktur.</p>
+
+  <h2>Veriler ve oyundaki karşılıkları</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Veri</th><th>Neden seçtik</th><th>Oyunda neye dönüştü</th><th>Kaynak</th></tr></thead>
+    <tbody>
+      <tr class="g"><td colspan="4">Arazi</td></tr>
+      <tr><td>Yükseklik ve zemin görüntüsü (5 m)</td><td>Üs gerçek bir yere kurulsun</td><td>1 km² 3B zemin; eğimi 15° üstü kareye yapı kurulamaz (sınır: oyun değeri)</td><td><a href="https://pgda.gsfc.nasa.gov/products/104">NASA GSFC PGDA</a>, Bertone vd. 2025 (V-9)</td></tr>
+      <tr><td>18,6 yıllık ortalama aydınlanma</td><td>Kutupta ışık kareden kareye değişir</td><td>Güneş paneli ve sera verimi</td><td><a href="https://pgda.gsfc.nasa.gov/products/69">NASA PGDA / LOLA</a>, Mazarico vd. 2011 (V-10)</td></tr>
+      <tr><td>Yıllık en yüksek sıcaklık (110 K ve altı)</td><td>Su buzu bu soğuk bölgelerde kararlı kalır</td><td>Buza uzaklık, su rafinerisi verimi</td><td><a href="https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_prp/">LRO Diviner</a>, Paige vd. 2010 (V-11)</td></tr>
+      <tr><td>Çevre yüksekliği ve görüntüsü (8 × 8 km)</td><td>Ufuk çizgisi de gerçek olsun</td><td>Çevredeki tepeler (yalnız görsel)</td><td><a href="https://pgda.gsfc.nasa.gov/products/104">NASA GSFC PGDA</a>, Bertone vd. 2025 (V-13)</td></tr>
+      <tr><td>Artemis III aday bölgeleri, IM-1 ve IM-2 iniş noktaları</td><td>Yer seçimi gerçek göreve dayansın</td><td>de Gerlache Rim 2 seçimi, iniş noktası işaretleri</td><td><a href="https://www.nasa.gov/news-release/nasa-provides-update-on-artemis-iii-moon-landing-regions/">NASA</a>, <a href="https://www.lroc.asu.edu/images/1401">LROC</a> (V-3)</td></tr>
+
+      <tr class="g"><td colspan="4">Yaşam ve kapalı döngü</td></tr>
+      <tr><td>Kişi başı günlük O2 0,89 · su 2,79 · yiyecek 1,76 · CO2 1,08 kg</td><td>Üssün ne kadar üretmesi gerektiğini belirler</td><td>3 kişinin günlük tüketimi ve başlangıç stoku</td><td>NASA kütle dengesi (V-1)</td></tr>
+      <tr><td>Uluslararası Uzay İstasyonu'nda suyun yaklaşık %98'i geri kazanılır</td><td>Su döngüsünün önemini gösterir</td><td>Su geri kazanım yapısı (oyunda %90, oyun değeri)</td><td><a href="https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/">NASA ISS</a> (V-7)</td></tr>
+      <tr><td>Buzlu regolitten su, sudan oksijen</td><td>Yerinde kaynak üretimini anlatır</td><td>Su rafinerisi ve yaşam desteği zinciri</td><td><a href="https://www.youtube.com/watch?v=pBWFY5Sm9AA">TÜBİTAK UZAY sunumu</a> (V-5)</td></tr>
+
+      <tr class="g"><td colspan="4">Yerleşim</td></tr>
+      <tr><td>Reaktör yaşam alanından 1 km'den uzakta; modüller birbirine bağlanır</td><td>Vaziyet planının ana kuralı</td><td>Reaktör en az 500 m uzakta (alan 1 km² olduğu için ölçekli); bağlı olmayan yapı çalışmaz</td><td><a href="https://www.nasa.gov/moonbase-systems/">NASA Moon Base</a> (V-2)</td></tr>
+      <tr><td>Temiz ve kirli alan ayrımı</td><td>Mimari komşuluk ilkesi</td><td>Uyku alanı ya da mutfak, hijyenin yanındaysa −%20 (oyun değeri)</td><td>NASA NextSTEP çalışmaları (V-6)</td></tr>
+      <tr><td>Apollo 12'nin iniş tozu yaklaşık 160 m ötedeki Surveyor 3'ü aşındırdı</td><td>İniş alanının neden uzak olması gerektiğini gösterir</td><td>İniş alanı en az 200 m uzakta (oyun değeri)</td><td><a href="https://ntrs.nasa.gov/citations/20120008741">NASA NTRS</a> (V-4)</td></tr>
+
+      <tr class="g"><td colspan="4">Olaylar</td></tr>
+      <tr><td>9 Ekim 2024 X1.8 güneş patlaması ve parçacık olayı</td><td>Tehlike gerçek bir kayda dayansın</td><td>6. gün güneş patlaması</td><td><a href="https://ccmc.gsfc.nasa.gov/DONKI/">NASA CCMC DONKI</a> (V-12)</td></tr>
+      <tr><td>Güneş patlaması için sığınak tasarımları</td><td>Tehlikeye mimari cevap</td><td>Radyasyon sığınağı mürettebatı korur; yoksa moral 30 düşer (oyun değeri)</td><td><a href="https://ntrs.nasa.gov/citations/20150001237">NASA NTRS</a> (V-8)</td></tr>
+      <tr><td>Ay gecesi çoğu yerde yaklaşık 14 Dünya günü sürer, kutuplarda değişir</td><td>Tek enerji kaynağına güvenilemeyeceğini gösterir</td><td>9. gün uzun gece: paneller durur, batarya ve reaktör gerekir (süresi oyun değeri)</td><td><a href="https://ntrs.nasa.gov/citations/20080034478">NASA NTRS</a> (V-4)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Oyun değeri olanlar</h2>
+  <p>Başarı yüzdesi, moral, yapım süreleri, açılma günleri, yapıların güç ve üretim miktarları ile hijyen suyu (kişi başı 3 kg/gün) takımın denge için belirlediği örnek oyun değerleridir. Oyunda "Oyun" rozetiyle gösterilir.</p>
+
+  <h2>Sınırlar</h2>
+  <p>14 günlük süre ve 1 km² alan oyun için ölçeklenmiştir. Güneş gerçekte ufkun en çok yaklaşık 1,6° üstündedir; sahnede görünürlük için 9° gösterilir.</p>
+  <p class="note">Veriler KAYITLI: V-1 – V-8 15 Aralık 2026, V-9 – V-13 20 Aralık 2026. Lisans: V-9 ve V-13 CC-BY 4.0 (Bertone vd. 2025, doi:10.5281/zenodo.17954508; oyun için kırpıldı ve yeniden örneklendi). Diğer NASA verileri kamu malı. TÜBİTAK UZAY sunumundan yalnız bilgi alındı.</p>
+</main>
+</body>
+</html>
