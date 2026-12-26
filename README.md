@@ -1,6 +1,6 @@
 # Kayıp Mimar · Ay üssü simülasyonu
 
-Takım 5. Tarayıcıda çalışan 3B Ay üssü kurma oyunu.
+Takım 5 · UMAY. Tarayıcıda çalışan 3B Ay üssü kurma oyunu.
 
 - Oyun: https://earthbasetakim5-gif.github.io/kayip-mimar/
 - Hangi veriyi neden kullandık: https://earthbasetakim5-gif.github.io/kayip-mimar/veri.html
